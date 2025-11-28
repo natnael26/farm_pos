@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables (Keep your secrets safe!)
+.env
+*/.env
+
+# Production builds
+build/
+dist/
+*/dist/
+
+# System files
+.DS_Store
